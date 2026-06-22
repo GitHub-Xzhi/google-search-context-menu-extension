@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "Google搜索右键菜单",
+  "version": "1.0.0",
+  "description": "在选中文字后，通过浏览器原生右键菜单显示谷歌搜索。",
+  "icons": {
+    "16": "icon16.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  },
+  "permissions": [
+    "contextMenus"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  }
+}
